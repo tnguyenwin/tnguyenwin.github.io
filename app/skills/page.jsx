@@ -11,7 +11,7 @@ export default function Skills() {
     const skillsCategories = [
         {
             category: 'LANGUAGES',
-            items: 'HTML--CSS--JS & Node.js--C#--SQL--Python--Batch, PowerShell & Bash--WASM--GLSL--PHP--Java'
+            items: 'HTML--CSS--JS & Node.js--C#--SQL--Python--Batch, PowerShell, & Bash--WASM--GLSL--PHP--Java'
         },
         {
             category: 'WEBSITE BUILDERS',
@@ -28,7 +28,7 @@ export default function Skills() {
         },
         {
             category: 'WEBGL',
-            items: 'Three.js--Babylon.js--PlayCanvas--Unity--Godot Engine--WebGL'
+            items: 'Three.js--Babylon.js--PlayCanvas--Godot Engine--WebGL--Unity'
         },
         {
             category: 'ASSET CREATION',
@@ -40,7 +40,7 @@ export default function Skills() {
         },
         {
             category: 'JS FRAMEWORKS',
-            items: 'React.js--Next.js--Create React App--React Native--Expo Go'
+            items: 'React--Next.js--Create React App--React Native--Expo Go'
         },
         {
             category: 'CSS FRAMEWORKS',
@@ -70,7 +70,7 @@ export default function Skills() {
         },
         {
             category: 'GIT CLIENTS & UI',
-            items: 'Git--GitHub Desktop--Visual Studio Code--Visual Studio--GitHub Dev'
+            items: 'GitHub Desktop--Git CLI--Visual Studio Code--Visual Studio--GitHub Dev'
         },
         {
             category: 'DEVOPS & CI/CD',
@@ -78,7 +78,7 @@ export default function Skills() {
         },
         {
             category: 'PACKAGE MANAGERS',
-            items: 'NPM--Yarn--PIP--NuGet'
+            items: 'Yarn--NPM--PIP--NuGet'
         },
         {
             category: 'PROJECT MANAGEMENT',
@@ -106,11 +106,11 @@ export default function Skills() {
         },
         {
             category: 'TEXT & MEDIA CONVERTORS',
-            items: 'FFmpeg--Pandoc--ImageMagick--Ezgif--PDFsam'
+            items: 'FFmpeg--Pandoc--ImageMagick--Ezgif--PDFsam--Adobe Acrobat'
         },
         {
             category: 'VIDEO CONFERENCING',
-            items: 'Google Meet--Zoom--Slack--Discord'
+            items: 'Microsoft Teams--Google Meet--Zoom--Slack--Discord'
         },
         {
             category: 'SCREEN CAPTURE',
@@ -130,7 +130,7 @@ export default function Skills() {
         },
         {
             category: 'OTHER SKILLS',
-            items: 'AJAX--Scaffolding--Markdown--SEO--GEO'
+            items: 'FIS FCM--AJAX--Scaffolding--Markdown--SEO--GEO'
         }
     ];
 

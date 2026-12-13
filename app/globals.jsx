@@ -6,11 +6,11 @@ export const styleDefaults = {
     textColor: 'text-black dark:text-white',
     textColorSecondary:
         'text-[rgb(38.75%,38.75%,38.75%)] dark:text-[rgb(61.25%,61.25%,61.25%)]',
-    borderColor: 'border-[#E8E8E8] dark:border-[#2e2e2e]', // border-[rgb(220,220,220)]
-    outlineColor: 'outline-[#E8E8E8] dark:outline-[#2e2e2e]',
+    borderColor: 'border-[#EFEFEF] dark:border-[#2e2e2e]', // border-[rgb(220,220,220)]
+    outlineColor: 'outline-[#EFEFEF] dark:outline-[#2e2e2e]',
     outlineColorHover:
         'focus-within:outline-[#959595]  dark:focus-within:outline-[#6a6a6a]',
-    shadowColor: 'shadow-[#E8E8E8] dark:shadow-black',
+    shadowColor: 'shadow-[#EFEFEF] dark:shadow-black',
     button: 'transition-colors duration-200 ease-in-out lg:text-lg flex w-full items-center justify-center gap-1 lg:gap-2 rounded-[0.25rem] px-2 py-1 text-[10px] lg:m-0 lg:px-4 lg:py-2 font-medium lg:w-auto border-2'
 };
 
@@ -24,7 +24,7 @@ export const styleTemplates = {
         // 'bg-linear-[45deg,black_0%,#808080_30%,black_50%,#808080_70%,black_100%] dark:bg-linear-[45deg,white_0%,#808080_30%,#808080_50%,#808080_70%,white_100%] bg-clip-text text-transparent bg-[length:200%_100%] [animation:shimmer_3s_linear_infinite]',
         // 'bg-linear-[45deg,white_0%,rgba(186,186,255,0.75)_50%,white_100%] bg-clip-text text-transparent bg-[length:200%_100%] [animation:shimmer_3s_linear_infinite]',
         'bg-linear-[0deg,black_0%,rgba(0,0,0,0.625)_87.5%] dark:bg-linear-[180deg,white_0%,rgba(255,255,255,0.125)_200%] bg-clip-text text-transparent bg-[length:200%_100%]',
-    threeCanvas: `size-[384px] cursor-pointer group rounded-[3rem] border-16 border-transparent bg-[radial-gradient(at_50%_50%,_rgb(243,243,240)_50%,_rgb(255,255,255)_75%,_rgb(243,243,240)_100%)] dark:bg-[radial-gradient(at_50%_50%,_rgb(28,28,31)_50%,_rgb(15,15,19)_75%,_rgb(28,28,31)_100%)] shadow-lg ${styleDefaults.shadowColor} outline-2 dark:outline outline-[#E8E8E8] dark:outline-[#3c3c4c] flex items-center justify-center relative aspect-square`
+    threeCanvas: `size-[384px] cursor-pointer group rounded-[3rem] border-16 border-transparent bg-[radial-gradient(at_50%_50%,_rgb(243,243,240)_50%,_rgb(255,255,255)_75%,_rgb(243,243,240)_100%)] dark:bg-[radial-gradient(at_50%_50%,_rgb(28,28,31)_50%,_rgb(15,15,19)_75%,_rgb(28,28,31)_100%)] shadow-lg ${styleDefaults.shadowColor} outline-2 dark:outline outline-[#EFEFEF] dark:outline-[#3c3c4c] flex items-center justify-center relative aspect-square`
 };
 
 /*

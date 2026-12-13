@@ -209,15 +209,15 @@ export default function Home() {
                                 <ul className='ms-4 flex list-inside list-disc flex-col gap-2'>
                                     <li>
                                         <span className='me-1 rounded-lg border border-green-400 bg-green-100 px-1 py-px text-green-600 dark:border-green-600 dark:bg-green-900 dark:text-green-300'>
-                                            AAS
-                                        </span>{' '}
-                                        Software Development
-                                    </li>
-                                    <li>
-                                        <span className='me-1 rounded-lg border border-yellow-400 bg-yellow-100 px-1 py-px text-yellow-600 dark:border-yellow-600 dark:bg-yellow-900 dark:text-yellow-300'>
                                             BAS
                                         </span>{' '}
                                         Applied Business Management
+                                    </li>
+                                    <li>
+                                        <span className='me-1 rounded-lg border border-green-400 bg-green-100 px-1 py-px text-green-600 dark:border-green-600 dark:bg-green-900 dark:text-green-300'>
+                                            AAS
+                                        </span>{' '}
+                                        Software Development
                                     </li>
                                 </ul>
                             </li>
@@ -228,9 +228,9 @@ export default function Home() {
                                 <ul className='ms-4 flex list-inside list-disc flex-col gap-2'>
                                     <li>
                                         <span className='me-1 rounded-lg border border-green-400 bg-green-100 px-1 py-px text-green-600 dark:border-green-600 dark:bg-green-900 dark:text-green-300'>
-                                            CPC
+                                            CoC
                                         </span>{' '}
-                                        Front-End Web Development
+                                        Mobile Application Development
                                     </li>
                                     <li>
                                         <span className='me-1 rounded-lg border border-green-400 bg-green-100 px-1 py-px text-green-600 dark:border-green-600 dark:bg-green-900 dark:text-green-300'>
@@ -240,9 +240,9 @@ export default function Home() {
                                     </li>
                                     <li>
                                         <span className='me-1 rounded-lg border border-green-400 bg-green-100 px-1 py-px text-green-600 dark:border-green-600 dark:bg-green-900 dark:text-green-300'>
-                                            CoC
+                                            CPC
                                         </span>{' '}
-                                        Mobile Application Development
+                                        Front-End Web Development
                                     </li>
                                 </ul>
                             </li>
@@ -290,7 +290,7 @@ export default function Home() {
                                 <li className='ms-4 list-none'>
                                     <ul className='ms-4 flex list-inside list-disc flex-col gap-2'>
                                         <li>2D or 3D</li>
-                                        <li>Bitmap, Vector or Video</li>
+                                        <li>Bitmap, Vector, or Video</li>
                                     </ul>
                                 </li>
                                 {/* LOGO CREATION */}
@@ -300,7 +300,7 @@ export default function Home() {
                                 <li className='ms-4 list-none'>
                                     <ul className='ms-4 flex list-inside list-disc flex-col gap-2'>
                                         <li>2D or 3D</li>
-                                        <li>Bitmap, Vector or Video</li>
+                                        <li>Bitmap, Vector, or Video</li>
                                     </ul>
                                 </li>
                             </ul>

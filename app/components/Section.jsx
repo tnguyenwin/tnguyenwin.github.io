@@ -41,7 +41,7 @@ export default function SectionGeneric({
         <section
             id={id}
             className={`relative p-4 transition-opacity duration-1000 ease-in-out ${pageInit ? 'opacity-100' : 'opacity-0'}`}>
-            <div className='absolute inset-0 bg-[linear-gradient(to_right,rgba(232,232,232,0.75)_1px,transparent_1px),linear-gradient(to_bottom,rgba(232,232,232,0.75)_1px,transparent_1px)] bg-[size:48px_48px] dark:bg-[linear-gradient(to_right,rgba(46,46,46,0.5)_1px,transparent_1px),linear-gradient(to_bottom,rgba(46,46,46,0.5)_1px,transparent_1px)]'></div>
+            <div className='absolute inset-0 bg-[linear-gradient(to_right,rgba(232,232,232,0.375)_1px,transparent_1px),linear-gradient(to_bottom,rgba(232,232,232,0.375)_1px,transparent_1px)] bg-[size:48px_48px] dark:bg-[linear-gradient(to_right,rgba(46,46,46,0.375)_1px,transparent_1px),linear-gradient(to_bottom,rgba(46,46,46,0.375)_1px,transparent_1px)]'></div>
             <div
                 ref={refSection}
                 className={`relative container mx-auto flex items-center justify-center ${!hasViewportHeight ? 'lg:min-h-[calc((100vh-101px)*var(--base-zoom))]' : ''} lg:gap-32 ${extraClasses || ''} lg:flex-row`}>

@@ -13,6 +13,83 @@ import ScrollToTop from '../components/ScrollToTop';
 export default function Portfolio() {
     const tabsData = [
         {
+            category: 'Business',
+            projectsParent: [
+                // Pawesome Bingo
+                {
+                    projectName: 'Pawesome Bingo',
+                    projectsChildren: [
+                        {
+                            title: 'PROJECT MGMT 1 & 2',
+                            image: '/pages/portfolio/pb.jpg',
+                            imageIsBright: true,
+                            body: 'Website for two-term, non-profit fundraising event using Webflow & Cloudflare Pages.',
+                            buttons: (
+                                <>
+                                    <PortfolioLink
+                                        isPrimary={true}
+                                        href={'https://pawesomebingo.pages.dev'}
+                                    />
+                                    <PortfolioLink
+                                        href={
+                                            'https://github.com/pawesomebingo/pawesomebingo.github.io'
+                                        }
+                                    />
+                                </>
+                            )
+                        }
+                    ]
+                },
+                // Oregon Pacific Bank
+                {
+                    projectName: 'Oregon Pacific Bank',
+                    projectsChildren: [
+                        {
+                            title: 'CO-OP',
+                            image: '/pages/portfolio/opb.jpg',
+                            imageIsBright: true,
+                            body: 'Web form for Merchant Services using FIS CollabHub SiteDrops and CSS.'
+                        }
+                    ]
+                },
+                // Advanced Excel
+                {
+                    projectName: 'TOP 10 F500 COMPANIES ',
+                    projectsChildren: [
+                        {
+                            title: 'Advanced Excel',
+                            image: '/pages/portfolio/excel_f500.jpg',
+                            body: 'Presentation slide of top ten Fortune 500 companies from 2017 using Google Sheets & Slides.'
+                        }
+                    ]
+                },
+                // My Portfolio
+                {
+                    projectName: 'My Portfolio',
+                    projectsChildren: [
+                        {
+                            title: 'Personal Portfolio',
+                            image: '/global/website.png',
+                            body: 'Portfolio website using Next.js & Cloudflare Pages.',
+                            buttons: (
+                                <>
+                                    <PortfolioLink
+                                        isPrimary={true}
+                                        href={'https://tnguyenwin.pages.dev'}
+                                    />
+                                    <PortfolioLink
+                                        href={
+                                            'https://github.com/tnguyenwin/tnguyenwin.github.io'
+                                        }
+                                    />
+                                </>
+                            )
+                        }
+                    ]
+                }
+            ]
+        },
+        {
             category: 'Technology',
             projectsParent: [
                 // Waka Daiko
@@ -22,7 +99,7 @@ export default function Portfolio() {
                         {
                             title: 'CAPSTONE',
                             image: '/pages/portfolio/capstone.jpg',
-                            body: 'Two-term, team website demo using ASP.NET, Tailwind CSS, & SmarterASP.net.',
+                            body: 'Two-term, 12-13 pages team website demo using ASP.NET, Tailwind CSS, & SmarterASP.net.',
                             buttons: (
                                 <>
                                     <PortfolioLink
@@ -120,7 +197,7 @@ export default function Portfolio() {
                     projectName: 'Blog Posts',
                     projectsChildren: [
                         {
-                            title: 'REACT.JS',
+                            title: 'REACT',
                             image: '/pages/portfolio/blog_posts.jpg',
                             body: 'Term / labs website demo using React, JSON Server, Bootstrap, GitHub Pages, & Vercel.',
                             buttons: (
@@ -236,61 +313,22 @@ export default function Portfolio() {
             ]
         },
         {
-            category: 'Business',
+            category: 'Game Dev',
             projectsParent: [
-                // Pawesome Bingo
+                // Unknown FPS
                 {
-                    projectName: 'Pawesome Bingo',
+                    projectName: 'Unknown FPS',
                     projectsChildren: [
                         {
-                            title: 'PROJECT MGMT 1 & 2',
-                            image: '/pages/portfolio/pb.jpg',
-                            imageIsBright: true,
-                            body: 'Website for two-term, non-profit fundraising event using Webflow & Cloudflare Pages.',
+                            title: 'Godot WebGL Demo',
+                            image: '/pages/portfolio/ufps.jpg',
+                            body: 'Controls are WASD (walk), Left Shift (sprint), Spacebar (jump), Mouse Movement (look).',
                             buttons: (
                                 <>
                                     <PortfolioLink
                                         isPrimary={true}
-                                        href={'https://pawesomebingo.pages.dev'}
-                                    />
-                                    <PortfolioLink
                                         href={
-                                            'https://github.com/pawesomebingo/pawesomebingo.github.io'
-                                        }
-                                    />
-                                </>
-                            )
-                        }
-                    ]
-                },
-                // Advanced Excel
-                {
-                    projectName: 'TOP 10 F500 COMPANIES ',
-                    projectsChildren: [
-                        {
-                            title: 'Advanced Excel',
-                            image: '/pages/portfolio/excel_f500.jpg',
-                            body: 'Presentation slide of top ten Fortune 500 companies from 2017 using Google Sheets & Slides.'
-                        }
-                    ]
-                },
-                // My Portfolio
-                {
-                    projectName: 'My Portfolio',
-                    projectsChildren: [
-                        {
-                            title: 'Personal Portfolio',
-                            image: '/global/website.png',
-                            body: 'Portfolio site using Next.js & Cloudflare Pages.',
-                            buttons: (
-                                <>
-                                    <PortfolioLink
-                                        isPrimary={true}
-                                        href={'https://tnguyenwin.pages.dev'}
-                                    />
-                                    <PortfolioLink
-                                        href={
-                                            'https://github.com/tnguyenwin/tnguyenwin.github.io'
+                                            'https://tnguyenwin-testing.pages.dev'
                                         }
                                     />
                                 </>
@@ -301,8 +339,7 @@ export default function Portfolio() {
             ]
         }
     ];
-    const [selectedTabCategory, setSelectedTabCategory] =
-        useState('Technology');
+    const [selectedTabCategory, setSelectedTabCategory] = useState('Business');
     const [selectedTabItem, setSelectedTabItem] = useState(0);
     const projectsChildren = tabsData.find(
         tab => tab.category === selectedTabCategory
