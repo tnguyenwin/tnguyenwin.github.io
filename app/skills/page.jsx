@@ -11,11 +11,11 @@ export default function Skills() {
     const skillsCategories = [
         {
             category: 'LANGUAGES',
-            items: 'HTML--CSS--JS & Node.js--C#--SQL--Python--Batch, PowerShell, & Bash--WASM--GLSL--PHP--Java'
+            items: 'HTML--CSS--JS, Node.js, & TS--C#--SQL--Python--Batch, PowerShell, & Bash--WASM--GLSL & C--PHP--Java'
         },
         {
             category: 'WEBSITE BUILDERS',
-            items: 'Webflow--Framer--WordPress--Wix--Squarespace--Shopify--Weebly--Google Sites--Canva Sites--Grapes.js',
+            items: 'Webflow--Wix--Framer--WordPress--Squarespace--Shopify--Weebly--Google Sites--Canva Sites--Grapes.js',
             subItems: {
                 2: 'WordPress.org (self-host)--WordPress.com (cloud)--Elementor (plugin)--Gutenberg (plugin)',
                 3: 'Classic (editor)--Editor X (editor)--Studio (editor)--Blocks (editor)--Codux (application)',
@@ -24,7 +24,7 @@ export default function Skills() {
         },
         {
             category: 'HOSTING PROVIDERS',
-            items: 'Cloudflare Pages--GitHub Pages--SmarterASP.net--Vercel--HTTPD--Microsoft Azure--Appwrite--Self-Hosting (Node.js, Python, VSC LiveServer extension, etc.)'
+            items: 'Cloudflare Pages--GitHub Pages--SmarterASP.NET--Vercel--HTTPD--Microsoft Azure--Appwrite--Self-Hosting (Node.js, Python, VSC LiveServer extension, etc.)'
         },
         {
             category: 'WEBGL',

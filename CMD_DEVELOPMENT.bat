@@ -2,7 +2,6 @@
 
 ECHO ----
 ECHO 1 - [ dev ]
-@REM ECHO 2 - [ optimize-glb ]
 ECHO 2 - [ build ]
 ECHO 3 - [ serve ]
 ECHO 7 - [ wrangler-dev ]
@@ -16,10 +15,6 @@ SET /P input="ENTER: "
 IF %input% == 1 (
     CALL yarn run dev
 )
-
-@REM IF %input% == 2 (
-@REM     CALL yarn run optimize-glb
-@REM )
 
 IF %input% == 2 (
     CALL yarn run build
