@@ -8,7 +8,8 @@
         "lint": "next lint",
         "serve": "serve out --listen 80",
         "wrangler-dev": "wrangler pages dev",
-        "wrangler-deploy": "wrangler pages deploy"
+        "wrangler-deploy-dev": "wrangler pages deploy out --project-name=tnguyenwin --branch=test",
+        "wrangler-deploy-prod": "wrangler pages deploy"
     },
     "dependencies": {
         "-": "^0.0.1",

@@ -32,10 +32,9 @@
     - Use Jekyll for Blog page by using custom \_config.yml file in Blog directory (OR) make Blog page use Markdown instead of Database and make Showcase page use Database instead.
 - PORTFOLIO
     - Fix slow hyperlink icon color change on hover for portfolio items.
-    - Add animation transition for tab toggling.
     - Add custom icons per project.
     - Add lengthier descriptions of each project.
-    - Add first person demos (ThreeJS, BabylonJS, PlayCanvas, Godot, GDevelop, Defold, etc.).
+    - Add more first person demos (ThreeJS, BabylonJS, PlayCanvas, GDevelop, Defold, etc.).
     - Add LCC fetch emails from course app.
     - Searchable skills.
 - SKILLS
@@ -45,6 +44,7 @@
 - RESUME
     - Complete resume page.
 - MISC
+    - Migrate deprecated Wrangler CLI to new CF CLI.
     - Add more gradients to background.
     - Add motion safe/reduced classes to compliment transition classes.
     - Convert responsive breakpoints to "md" instead of "lg".
