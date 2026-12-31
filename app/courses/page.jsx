@@ -20,7 +20,7 @@ export default function Courses() {
         },
         {
             category: 'CHEMEKETA COMMUNITY COLLEGE',
-            items: 'Core--For LCC--Electives',
+            items: 'Core Prerequisites--LCC Prerequisite--Electives',
             subItems: {
                 0: 'MTH 095 — Intermediate Algebra--MTH 070 — Elementary Algebra--WR 121 — Academic Composition--WR 115 — Introduction to Composition--WR 090 — Fundamentals of Writing',
                 1: 'CS 160 — Introduction to Computer Science',

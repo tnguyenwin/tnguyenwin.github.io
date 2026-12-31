@@ -6,6 +6,21 @@
     --pulse-opacity-end: 1;
 }
 
+.no-script *,
+.no-script *::before,
+.no-script *::after {
+    animation: none !important;
+    transition: none !important;
+    opacity: 100 !important;
+}
+
+noscript {
+    display: block;
+    padding: 4rem 0.25rem;
+    color: red;
+    text-align: center;
+}
+
 .dark {
     --pulse-opacity-start: 0.75;
     --pulse-opacity-end: 1;

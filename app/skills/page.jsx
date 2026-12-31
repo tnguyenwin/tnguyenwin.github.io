@@ -17,9 +17,8 @@ export default function Skills() {
             category: 'WEBSITE BUILDERS',
             items: 'Webflow--Wix--Framer--WordPress--Squarespace--Shopify--Weebly--Google Sites--Canva Sites--Grapes.js',
             subItems: {
-                2: 'WordPress.org (self-host)--WordPress.com (cloud)--Elementor (plugin)--Gutenberg (plugin)',
-                3: 'Classic (editor)--Editor X (editor)--Studio (editor)--Blocks (editor)--Codux (application)',
-                4: 'Classic (editor)--Studio (editor)'
+                1: 'Classic (editor)--Editor X (editor)--Studio (editor)--Blocks (editor)--Codux (application)',
+                3: 'WordPress.org (self-host)--WordPress.com (cloud)--Elementor (plugin)--Gutenberg (plugin)'
             }
         },
         {

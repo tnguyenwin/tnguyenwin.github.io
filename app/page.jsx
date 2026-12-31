@@ -193,7 +193,7 @@ export default function Home() {
                             <li>
                                 <ul className='ms-4 flex list-inside list-disc flex-col'>
                                     <li>UI / UX</li>
-                                    <li>Web, Software & Game Development</li>
+                                    <li>Web, Software, & Game Development</li>
                                     <li>Art & Design</li>
                                     <li>Programming</li>
                                     <li>Marketing</li>
