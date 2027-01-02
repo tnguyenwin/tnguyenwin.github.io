@@ -18,19 +18,19 @@ jobs:
               with:
                   node-version: '22.x'
 
-            - name: Enable Corepack
-              run: |
-                  corepack enable
-                  corepack prepare yarn@4.19.0 --activate
+            - name: Setup Bun
+              uses: oven-sh/setup-bun@v2
+              with:
+                  bun-version: latest
 
             - name: Install dependencies
-              run: yarn install
+              run: bun install --frozen-lockfile
 
             - name: Build application with retry on failure
               run: |
                   max_attempts=3
                   count=1
-                  until yarn run build; do
+                  until bun run build; do
                     if [ $count -eq $max_attempts ]; then
                       echo "Build failed after $count attempts."
                       exit 1

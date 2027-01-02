@@ -14,34 +14,34 @@ ECHO ----
 SET /P input="ENTER: "
 
 IF %input% == 1 (
-    CALL yarn run dev
+    CALL bun run dev
 )
 
 IF %input% == 2 (
-    CALL yarn run build
+    CALL bun run build
 )
 
 IF %input% == 3 (
-    CALL yarn run serve
+    CALL bun run serve
 )
 
 IF %input% == 4 (
-    CALL yarn run wrangler-dev
+    CALL bun run wrangler-dev
 )
 
 IF %input% == 5 (
-    CALL yarn run wrangler-deploy-dev
+    CALL bun run wrangler-deploy-dev
 )
 
 IF %input% == 6 (
-    CALL yarn run wrangler-deploy-prod
+    CALL bun run wrangler-deploy-prod
 )
 IF %input% == 9 (
     CALL git reset --soft HEAD~1
 )
 
 IF %input% == 0 (
-    CALL yarn upgrade-interactive --latest
+    CALL bun upgrade-interactive --latest
 )
 
 ECHO ----

@@ -77,7 +77,7 @@ export default function Skills() {
         },
         {
             category: 'PACKAGE MANAGERS',
-            items: 'Yarn--NPM--PIP--NuGet'
+            items: 'Yarn--npm--Bun--pnpm--Pip--NuGet'
         },
         {
             category: 'PROJECT MANAGEMENT',

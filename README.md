@@ -2,8 +2,14 @@
 
 # LIVE DEMO
 
-- (#1) https://tnguyenwin.pages.dev
-- (#2) https://tnguyenwin.github.io
+- Official: https://tnguyenwin.pages.dev
+- Backup: https://tnguyenwin.github.io
+
+# INSTALL INSTRUCTIONS
+
+```batch
+bun pm trust sqlite3 && bun install
+```
 
 # DEVELOPMENT NOTES
 
