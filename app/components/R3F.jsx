@@ -89,8 +89,14 @@ export default function R3F({ extraClasses = '', path, credits }) {
 
     return (
         <>
-            <div className={`relative lg:!size-[384px] ${extraClasses}`}>
-                <Canvas gl={{ preserveDrawingBuffer: true }}>
+            <div
+                className={`relative size-[384px] min-h-[384px] min-w-[384px] shrink-0 ${extraClasses}`}>
+                <Canvas
+                    style={{
+                        width: '100%',
+                        height: '100%'
+                    }}
+                    gl={{ preserveDrawingBuffer: true }}>
                     <Suspense fallback={null}>
                         <Model
                             path={path}

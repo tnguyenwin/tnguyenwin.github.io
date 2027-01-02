@@ -39,7 +39,7 @@ export default function Skills() {
         },
         {
             category: 'JS FRAMEWORKS',
-            items: 'React--Next.js--Create React App--React Native--Expo Go'
+            items: 'React--Next.js--React Three Fiber--Create React App--React Native--Expo Go'
         },
         {
             category: 'CSS FRAMEWORKS',
@@ -88,8 +88,8 @@ export default function Skills() {
             items: 'NUnit--xUnit.net'
         },
         {
-            category: 'FILE SHARING',
-            items: 'GitHub--FileZilla--FTP & FTPS--SSH--Web Deploy--Google Drive--GitLab'
+            category: 'FILE SHARING / DEPLOYMENT',
+            items: 'GitHub--Cloudflare Wrangler & CF--FileZilla--FTP & FTPS--Microsoft Web Deploy--SSH--Google Drive--GitLab'
         },
         {
             category: 'DATA VISUALIZATION',
